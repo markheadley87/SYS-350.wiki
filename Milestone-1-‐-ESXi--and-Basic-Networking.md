@@ -48,4 +48,10 @@
 
 - Make sure the VSwitch its placed on is the one with internet access. (You should only need the one that comes with ESXi)
 
+### Creating VMs
+
+- First we need to create a firewall. I'm going to use PFSense
+- Follow through these menus to create the VM:
+
+
 
