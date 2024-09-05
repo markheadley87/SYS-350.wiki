@@ -52,6 +52,30 @@
 
 - First we need to create a firewall. I'm going to use PFSense
 - Follow through these menus to create the VM:
+- Click "Create Virtual Machine"
+
+![image](https://github.com/user-attachments/assets/e0414917-dbb5-463c-a4ef-1ad53afb7058)
+
+- Click Next
+
+![image](https://github.com/user-attachments/assets/4c6cf748-ffdb-443a-84cc-1c00ac6c30ed)
+
+- Name your firewall, and for the guest OS, select "Other Linux x64". This is because PFsense uses FreeBSD and that is not an option, other linux is the closest to FreeBSD for ESXi, this helps the VM work, if any other guest OS is selected, it might not boot properly. 
+
+![image](https://github.com/user-attachments/assets/7c258c9e-e9e8-4b37-882d-ef9b7f50cc4a)
+
+- Select the bigger datastore and click next
+
+![image](https://github.com/user-attachments/assets/340bb66b-f5b1-404c-ad97-b154b128e2fe)
+
+- Once at the "Customize Settings" tab, there are a couple special settings we need to set. One of them is going into the "Hard Drive" drop down and select the circle that says "Thin Provision". Then add a network adapter, set the first network adapter to "VM Network" and then set the second network adapter (The port group you created) "350-Mark" 
+
+![image](https://github.com/user-attachments/assets/d2c7f683-39de-4871-846f-1a6e3613daa8)
+
+![image](https://github.com/user-attachments/assets/b2b63686-1b42-4915-a0c3-7a02a08653d8)
+
+![image](https://github.com/user-attachments/assets/9df5efcf-fca2-4c3a-bb67-767eb26addd3)
+
 
 
 
