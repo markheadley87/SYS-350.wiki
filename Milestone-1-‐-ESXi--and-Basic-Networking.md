@@ -32,5 +32,10 @@
 
 ![image](https://github.com/user-attachments/assets/f2a5754f-15aa-4852-b3cd-2a61249f62e4)
 
-- 
+- Navigate to the storage tab, then to datastore browser, choose the larger datastore. 
+- Once the larger datastore is selected, create a folder inside of it called ISOs, this is where we will put our ISOs for VM creation
+
+![image](https://github.com/user-attachments/assets/13171771-0528-4ede-bfa2-cd31b58106d6)
+
+- Then back out of all of that, 
 
