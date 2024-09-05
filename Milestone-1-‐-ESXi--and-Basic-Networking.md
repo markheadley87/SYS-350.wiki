@@ -37,5 +37,15 @@
 
 ![image](https://github.com/user-attachments/assets/13171771-0528-4ede-bfa2-cd31b58106d6)
 
-- Then back out of all of that, 
+- Then back out of all of that by clicking the "Close" button in the bottom right. 
+- Enter the networking tab, by clicking on it, it should show this tab:
+
+![image](https://github.com/user-attachments/assets/bf576783-46df-4fb9-ac8a-a2dbefe5c620)
+
+- I've already made a port group for my lab "350-Mark" but you won't. Click "Add Port Group" and follow through the menu
+
+![image](https://github.com/user-attachments/assets/3813af38-a964-4a9f-96c4-1080ee09ea29)
+
+- Make sure the VSwitch its placed on is the one with internet access. (You should only need the one that comes with ESXi)
+
 
