@@ -28,5 +28,9 @@
 
 ![image](https://github.com/user-attachments/assets/ef67a810-9e48-42a2-8336-ee2c3671dfd7)
 
-- Once logged in, you should see a panel like this (without the VMs, or portgroups
+- Once logged in, you should see a panel like this (without the VMs, or portgroups)
+
+![image](https://github.com/user-attachments/assets/f2a5754f-15aa-4852-b3cd-2a61249f62e4)
+
+- 
 
