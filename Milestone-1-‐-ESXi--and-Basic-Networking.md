@@ -68,13 +68,27 @@
 
 ![image](https://github.com/user-attachments/assets/340bb66b-f5b1-404c-ad97-b154b128e2fe)
 
-- Once at the "Customize Settings" tab, there are a couple special settings we need to set. One of them is going into the "Hard Drive" drop down and select the circle that says "Thin Provision". Then add a network adapter, set the first network adapter to "VM Network" and then set the second network adapter (The port group you created) "350-Mark" 
+- Once at the "Customize Settings" tab, there are a couple special settings we need to set. One of them is going into the "Hard Drive" drop down and select the circle that says "Thin Provision". Then add a network adapter, set the first network adapter to "VM Network" and then set the second network adapter (The port group you created) "350-Mark" Then we also need to grab an ISO for the VM to boot off of. 
 
 ![image](https://github.com/user-attachments/assets/d2c7f683-39de-4871-846f-1a6e3613daa8)
 
 ![image](https://github.com/user-attachments/assets/b2b63686-1b42-4915-a0c3-7a02a08653d8)
 
 ![image](https://github.com/user-attachments/assets/9df5efcf-fca2-4c3a-bb67-767eb26addd3)
+
+- Then lets grab the ISO for the VM
+
+![image](https://github.com/user-attachments/assets/62f859bb-58c5-4cf8-b5ef-2e8b14ed5499)
+
+![image](https://github.com/user-attachments/assets/bc49a0d6-cfb7-4b51-89cc-150fdd0a072c)
+
+![image](https://github.com/user-attachments/assets/40a8ab07-acaf-47cc-a1fe-91239c110c04)
+
+- Then click next, then finish.
+- Follow those steps to install the xubuntu VM, I'll screenshot an overview of what that install process would look like
+
+
+
 
 
 
