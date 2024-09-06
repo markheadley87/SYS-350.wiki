@@ -85,8 +85,16 @@
 ![image](https://github.com/user-attachments/assets/40a8ab07-acaf-47cc-a1fe-91239c110c04)
 
 - Then click next, then finish.
-- Follow those steps to install the xubuntu VM, I'll screenshot an overview of what that install process would look like
+- Follow those steps to install the xubuntu VM
+- Here's the configuration for the PFSense firewall:
 
+![image](https://github.com/user-attachments/assets/d031bf1a-46e3-4dcf-b974-9e7d1c5abf6d)
+
+![image](https://github.com/user-attachments/assets/0205e5ab-0342-4c80-8b4d-75762875731b)
+
+- Here's the network configuration for the xubuntu VM as well, making sure its connected to the 350-Mark network interface in EXSi:
+
+![image](https://github.com/user-attachments/assets/3e729eda-60e7-4ecd-98d8-68a415e3d6d4)
 
 
 
