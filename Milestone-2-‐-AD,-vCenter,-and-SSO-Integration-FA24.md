@@ -77,6 +77,11 @@
 
 ![image](https://github.com/user-attachments/assets/408010e1-91ed-4760-aff5-620ae2053ced)
 
+- Click next past this point until you reach the next screenshot
+
+![image](https://github.com/user-attachments/assets/c85c6c3b-5d91-4b96-93a4-af5f09783e4d)
+
+
 
 
 
