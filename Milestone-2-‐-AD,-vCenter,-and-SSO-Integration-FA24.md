@@ -20,4 +20,11 @@
 - Change the date and time settings, as well as checking for all recommended updates
 - Check for recommended updates until no more show up, then exit the OOBE (Out-Of-Box-Experience)
 - Change the network adapter in ESXi to "350Mark" (in my case) and set a manual ip address of ```10.0.17.4/24```, a gateway of ```10.0.17.2``` and DNS server of ```10.0.17.2```
+- Make sure to rename the DC by running this powershell command: ```Rename-Computer -NewName "AD01"```, once done, restart the machine
+- Open up "Server Manager" and go to the "Add roles and features" tab.
+- Once thats opened, add these roles: Active Directory Services, DHCP, and DNS
+- Finish installing those, and create a forest, be sure to name it something like "mark.local" in my case
+- Once the forest is created, move over to the DNS options
+
+
 
