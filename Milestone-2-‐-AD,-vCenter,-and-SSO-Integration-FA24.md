@@ -22,7 +22,13 @@
 - Change the network adapter in ESXi to "350Mark" (in my case) and set a manual ip address of ```10.0.17.4/24```, a gateway of ```10.0.17.2``` and DNS server of ```10.0.17.2```
 - Make sure to rename the DC by running this powershell command: ```Rename-Computer -NewName "AD01"```, once done, restart the machine
 - Open up "Server Manager" and go to the "Add roles and features" tab.
+
+![image](https://github.com/user-attachments/assets/0716dec8-0440-45cd-8b67-bbcb8a423753)
+
 - Once thats opened, add these roles: Active Directory Services, DHCP, and DNS
+
+![image](https://github.com/user-attachments/assets/3029f7c4-b7db-46c7-ba8b-f42a218feceb)
+
 - Finish installing those, and create a forest, be sure to name it something like "mark.local" in my case
 - Once the forest is created, move over to the DNS options
 - Right click Forward Lookup Zones, and make a new zone
