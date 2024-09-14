@@ -43,6 +43,30 @@
 
 ![image](https://github.com/user-attachments/assets/f7423946-05b1-4e57-a5f5-6436871a0092)
 
+## Setting up VCenter
+
+### Installation
+
+- Install the VCSA into the MGT VM through a CD Drive:
+
+![image](https://github.com/user-attachments/assets/9bd2754d-699e-41d3-b7b7-da2a26744a39)
+
+- Mount the disk with ```mount "VMare VCSA"```
+- Extract the zip and cd through the directories until you make your way to the installer.sh file (found at ```/media/mgmt/VMWare VCSA/vcsa-ui-installer/lin64``` directory)
+- Run the installer.sh file with ```installer.sh``` and it will pull up a menu
+
+![image](https://github.com/user-attachments/assets/3e5d98df-382b-4778-b006-72cf9248c355)
+
+- Go through those menu's using the appropriate logins, FQDNs, and IP Addresses
+- Once the install is complete, navigate to the IP address you set it as (in this case its 10.0.17.3)
+
+![image](https://github.com/user-attachments/assets/c0b1425c-bce7-4243-8df3-f160c600f32a)
+
+
+
+
+
+
 
 
 
