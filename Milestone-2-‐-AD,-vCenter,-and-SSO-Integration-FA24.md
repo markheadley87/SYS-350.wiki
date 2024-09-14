@@ -62,6 +62,22 @@
 
 ![image](https://github.com/user-attachments/assets/c0b1425c-bce7-4243-8df3-f160c600f32a)
 
+- Login using the credentials set while in setup, and get to the main menu
+- Once in the main menu, we can add our ESXi host like this:
+
+![image](https://github.com/user-attachments/assets/3f61875b-f3cc-410c-9202-df5b0c43c85d)
+
+![image](https://github.com/user-attachments/assets/48c59e5e-928c-4394-9643-802c0a698d05)
+
+![image](https://github.com/user-attachments/assets/e65a9e50-f869-4fb9-b6ca-a8208a35e205)
+
+![image](https://github.com/user-attachments/assets/4b3b0529-035c-4549-8f27-e678abb80052)
+
+![image](https://github.com/user-attachments/assets/0e664dfb-3c41-4887-8134-a890fd0a8a61)
+
+![image](https://github.com/user-attachments/assets/408010e1-91ed-4760-aff5-620ae2053ced)
+
+
 
 
 
