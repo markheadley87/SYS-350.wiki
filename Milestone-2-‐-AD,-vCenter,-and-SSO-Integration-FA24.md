@@ -25,6 +25,19 @@
 - Once thats opened, add these roles: Active Directory Services, DHCP, and DNS
 - Finish installing those, and create a forest, be sure to name it something like "mark.local" in my case
 - Once the forest is created, move over to the DNS options
+- Right click Forward Lookup Zones, and make a new zone
+
+![image](https://github.com/user-attachments/assets/92d90d1c-5c54-4c90-8470-54eba988d21f)
+
+- Then do the same for the reverse lookup zone making sure it's for the 10.0.17.0 network
+
+![image](https://github.com/user-attachments/assets/b0a625b6-6520-4a7a-bcb3-cd7f19b1267d)
+
+- Then you can (in the forward lookup zone you created) add all the A records, making sure to add an associated PTR record
+
+![image](https://github.com/user-attachments/assets/f7423946-05b1-4e57-a5f5-6436871a0092)
+
+
 
 
 
