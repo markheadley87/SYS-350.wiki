@@ -27,5 +27,45 @@
 - Once through that process, click finish.
 - This process is to be repeated 3 times.
 
+### Configuring DNS
+
+- Create 3 A records with associated PTR records for each nested ESXi hosts
+
+![image](https://github.com/user-attachments/assets/687de046-943e-4822-9403-5ae2d86b1dc2)
+
+![image](https://github.com/user-attachments/assets/d67fed83-c0f8-4ed8-b41b-77a4df20b520)
+
+### Creating Templates
+
+- Go through the steps to create a VM normally like we did in milestone 1, once you have completed making the VM, turn it off and follow these steps:
+- Click "Convert to Template"
+
+![image](https://github.com/user-attachments/assets/20603819-9d6c-4dce-b925-5c2e371abb40)
+
+- Confirm and click Yes
+
+![image](https://github.com/user-attachments/assets/a25d69fc-767b-4814-b2bb-fcbe439ed182)
+
+- Then use the template to clone a new VM
+
+![image](https://github.com/user-attachments/assets/06dd7bef-7934-4454-8d73-47ff74787c5f)
+
+![image](https://github.com/user-attachments/assets/c266ac86-24c6-4124-9e4c-e680a03f8aea)
+
+![image](https://github.com/user-attachments/assets/11fbd15f-85bf-4625-889a-bd5d19e34e4c)
+
+![image](https://github.com/user-attachments/assets/1b8d49f1-5899-4745-80d6-916202d23f01)
+
+![image](https://github.com/user-attachments/assets/ec99cde7-e5a9-407e-a549-70af817c18ec)
+
+![image](https://github.com/user-attachments/assets/08bbe488-1015-4a43-aa4a-8a781810ab6e)
+
+- Then click finish
+- Then find the VM that we called "ub-clone", and turn it on
+
+![image](https://github.com/user-attachments/assets/460c4a53-6ccd-4402-992c-d4a7c4418374)
+
+
+
 
 
