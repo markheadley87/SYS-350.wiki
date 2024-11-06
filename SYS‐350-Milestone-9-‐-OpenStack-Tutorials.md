@@ -177,6 +177,14 @@ openstack role add --domain mydomain --user-domain mydomain --user admin admin
 
 - This tutorial also requires we login as our domain user... I'll finish this lab when I can figure out how to get it working.
 
+## Update 11/6/24 @ 1:07AM
+
+- I have been working on this since 9:30PM, Erik graciously gave me the fix for the Domain not appearing. By going to ```/var/snap/microstack/common/etc/horizon/local_settings.d/``` and modifying the ```_05_snap_tweaks.py``` to add this line: ```OPENSTACK_KEYSTONE_MULTIDOMAIN_SUPPORT = True```. Originally doing this bricked my entire OpenStack install even with a reversion showing this:
+
+![image](https://github.com/user-attachments/assets/a96c9d1f-a784-40e9-ad31-be52ad134f83)
+
+- So, I have had to completely restart my OpenStack for the 3rd time at the current moment. I will now continue from the Domains Tutorial on my own until I reach where I left off and edit the documentation above.
+
 
 
 
