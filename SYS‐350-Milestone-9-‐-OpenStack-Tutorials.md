@@ -21,7 +21,7 @@ sudo microstack.openstack catalog list
 
 ![image](https://github.com/user-attachments/assets/c16a4051-d091-441f-93be-8fc92d8d395d)
 
-- You can also just enter: ```microstack.openstack``` and it will put you into a console where we can remove the prefix: 
+- You can also just enter: ```microstack.openstack``` and it will put you into a console where we can remove the prefix (I will be using this for the rest of the lab, assume ```microstack.openstack``` as a prefix for all of the commands): 
 
 ![image](https://github.com/user-attachments/assets/cd8d6ff7-2f64-49f8-bcf0-3075a0344284)
 
