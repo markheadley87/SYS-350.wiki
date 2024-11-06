@@ -185,6 +185,8 @@ openstack role add --domain mydomain --user-domain mydomain --user admin admin
 
 - So, I have had to completely restart my OpenStack for the 3rd time at the current moment. I will now continue from the Domains Tutorial on my own until I reach where I left off and edit the documentation above.
 
+- Edit 2: Nevermind, even adding that in doesnt add the "Domains" in the dashboard. I really don't know what to do
+
 
 
 
