@@ -155,7 +155,31 @@ openstack role add --domain mydomain --user-domain mydomain --user admin admin
 
 ### Tutorial 7
 
-- 
+- Unfortunately, even after restarting the microstack service, I am still unable to have a domain login?
+
+![image](https://github.com/user-attachments/assets/4a8a3936-da67-48b2-91c2-0e8c828ee6fc)
+
+- Managing Global Resources, run this command: ```microstack.openstack openstack image list```
+
+![image](https://github.com/user-attachments/assets/3f1cdf89-e0b9-45ab-9d84-d23896803563)
+
+- This command would show less if I could be logged in under "mydomain", but despite showing the domain in the CLI, I cannot login to it. 
+
+- Creating a keypair through CLI uses this command: ```microstack.openstack keypair create --private-key ./mykeypair.pem --type ssh mykeypair```
+
+- This did not work on my system, so I will do it through the dashboard
+
+- Navigate to Project → Compute → Key Pairs and click the Create Key Pair button on the right
+
+![image](https://github.com/user-attachments/assets/30731781-7f72-41a2-80a6-bdfa9e2c8310)
+
+### Tutorial 8
+
+- This tutorial also requires we login as our domain user... I'll finish this lab when I can figure out how to get it working.
+
+
+
+
 
 
 
