@@ -25,5 +25,14 @@ sudo microstack.openstack catalog list
 
 ![image](https://github.com/user-attachments/assets/cd8d6ff7-2f64-49f8-bcf0-3075a0344284)
 
+- This command lists hypervisors:
+
+![image](https://github.com/user-attachments/assets/5d896f3c-0960-4997-a223-29e29ae8df98)
+
+### Tutorial 4
+
+- We can change the themes here:
+
+
 
 
